@@ -18,6 +18,6 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 ## Copyright Notices
 
-**MimeKit** is Copyright © 2013-2016 Xamarin Inc. (www.xamarin.com)
+**MimeKit** and **MailKit** are Copyright © 2013-2017 Jeffrey Stedfast
 
 

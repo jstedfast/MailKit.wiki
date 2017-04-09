@@ -90,7 +90,7 @@ When you know that you will be encrypting a message, it may be a good idea to us
 As mentioned earlier, S/MIME uses an _application/pkcs7-mime_ part with an _smime-type_ parameter with a value of _enveloped-data_ to encapsulate the encrypted content.
 
 
-The first thing you must do is find the <a href="T_MimeKit_Cryptography_ApplicationPkcs7Mime">ApplicationPkcs7Mime</a> part (see the section on <a href="WorkingWithMessages#TraversingMessages">Working with Messages</a>).
+The first thing you must do is find the <a href="T_MimeKit_Cryptography_ApplicationPkcs7Mime">ApplicationPkcs7Mime</a> part (see the section on [workingwithmessages]).
 
 
 **C#**<br />
@@ -115,7 +115,7 @@ public MimeEntity Decrypt (MimeMessage message)
 S/MIME can use either a _multipart/signed_ MIME part or a _application/pkcs7-mime_ MIME part for signed data.
 
 
-To digitally sign a <a href="T_MimeKit_MimeEntity">MimeEntity</a> using a _multipart/signed_ MIME part, it works exactly the same as it does for <a href="WorkingWithPGP#Sign">OpenPGP</a> using <a href="Overload_MimeKit_Cryptography_MultipartSigned_Create">MultipartSigned.Create</a>
+To digitally sign a <a href="T_MimeKit_MimeEntity">MimeEntity</a> using a _multipart/signed_ MIME part, it works exactly the same as it does for OpenPGP using <a href="Overload_MimeKit_Cryptography_MultipartSigned_Create">MultipartSigned.Create</a>
 
 
 **C#**<br />
@@ -247,4 +247,4 @@ public void VerifyPkcs7 (MimeMessage message)
 
 
 #### Other Resources
-<a href="WorkingWithMessages">Working with Messages</a><br />
+<a href="Working With Messages">Working with Messages</a><br /><a href="Working With OpenPGP">Working with OpenPGP</a><br />

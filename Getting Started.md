@@ -51,4 +51,4 @@ Once you've opened the appropriate **MailKit** solution file in either **Xamarin
 
 
 #### Other Resources
-<a href="CreatingMessages">Creating Messages</a><br /><a href="ParsingMessages">Parsing Messages</a><br /><a href="WorkingWithMessages">Working with Messages</a><br />
+<a href="Creating Messages">Creating Messages</a><br /><a href="Parsing Messages">Parsing Messages</a><br /><a href="Working With Messages">Working with Messages</a><br />

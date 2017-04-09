@@ -77,7 +77,7 @@ As mentioned earlier, PGP/MIME uses a _multipart/encrypted_ part to encapsulate 
 A _multipart/encrypted_ contains exactly 2 parts: the first <a href="T_MimeKit_MimeEntity">MimeEntity</a> is the version information while the second <a href="T_MimeKit_MimeEntity">MimeEntity</a> is the actual encrypted content and will typically be an _application/octet-stream_.
 
 
-The first thing you must do is find the <a href="T_MimeKit_Cryptography_MultipartEncrypted">MultipartEncrypted</a> part (see the section on <a href="WorkingWithMessages#TraversingMessages">Working with Messages</a>).
+The first thing you must do is find the <a href="T_MimeKit_Cryptography_MultipartEncrypted">MultipartEncrypted</a> part (see the section on [workingwithmessages]).
 
 
 **C#**<br />
@@ -182,4 +182,4 @@ public void Verify (MimeMessage message)
 
 
 #### Other Resources
-<a href="WorkingWithMessages">Working with Messages</a><br />
+<a href="Working With Messages">Working with Messages</a><br /><a href="Working With SMime">Working with S/MIME</a><br />

@@ -430,4 +430,4 @@ There are a number of useful filters that can be applied to a <a href="T_MimeKit
 
 
 #### Other Resources
-<a href="ParsingMessages">Parsing Messages</a><br />
+[parsingmessages]<br />

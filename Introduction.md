@@ -1,6 +1,6 @@
 # Introduction
 
-MimeKit and MailKit are a popular fully-featured email framework for .NET
+MimeKit and MailKit are popular fully-featured email frameworks for .NET
 
 
 
@@ -34,7 +34,7 @@ Robust: handles a wide variety of broken MIME formatting with ease.</li></ul></l
 All API's that might block allow canellation via <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">CancellationToken</a>.</li><li>
 All API's that perform I/O have async variants.</li><li>
 Client-side sorting and threading of messages.</li><li>
-Supports .NET 4.0, .NET 4.5, Xamarin.Android, Xamarin.iOS, Windows Phone 8.1, and more.</li></ul>
+Supports .NET 4.0, .NET 4.5, .NETStandard 1.3, Xamarin.Android, Xamarin.iOS, Windows Phone 8.1, and more.</li></ul>
 
 ## History
 
@@ -73,4 +73,4 @@ If MimeKit and/or MailKit have been helpful to you, please consider donating. Yo
 
 
 #### Other Resources
-<a href="GettingStarted">Getting Started</a><br />
+<a href="Getting Started">Getting Started</a><br />

@@ -51,4 +51,4 @@ while (!parser.IsEndOfStream) {
 
 
 #### Other Resources
-<a href="CreatingMessages">Creating Messages</a><br /><a href="WorkingWithMessages">Working with Messages</a><br />
+<a href="Creating Messages">Creating Messages</a><br /><a href="Working With Messages">Working with Messages</a><br />

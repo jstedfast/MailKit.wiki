@@ -211,7 +211,7 @@ Will you be my +1?
             message.Body = builder.ToMessageBody ();
 ```
 
-For more information, see <a href="CreatingMessages">Creating Messages</a>.
+For more information, see Creating Messages.
 
 
 
@@ -242,7 +242,7 @@ multipart/mixed
   text/plain
   application/octet-stream
   application/zip</pre></li><li id="MessageBodyExample5">
-The same as above, but with the first part replaced with either <a href="FrequentlyAskedQuestions#MessageBodyExample2">#2</a> or <a href="FrequentlyAskedQuestions#MessageBodyExample3">#3</a> To illustrate:<pre>
+The same as above, but with the first part replaced with either #2 or #3 To illustrate:<pre>
 multipart/mixed
   multipart/alternative
     text/plain
@@ -264,7 +264,7 @@ multipart/mixed
 For your convenience, the <a href="T_MimeKit_MimeMessage">MimeMessage</a> class has 2 properties that you may find useful: <a href="P_MimeKit_MimeMessage_TextBody">TextBody</a> and <a href="P_MimeKit_MimeMessage_HtmlBody">HtmlBody</a>.
 
 
-For more information, see <a href="WorkingWithMessages">Working with Messages</a>.
+For more information, see [workingwithmessages].
 
 
 

@@ -168,4 +168,4 @@ To make things even simpler still, MimeKit allows you to explicitly cast a <a hr
 
 
 #### Other Resources
-<a href="ParsingMessages">Parsing Messages</a><br />
+<a href="Parsing Messages">Parsing Messages</a><br />
