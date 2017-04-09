@@ -1,0 +1,35 @@
+# IMailFolder.GetStream Method (UniqueId, Int32, Int32, CancellationToken, ITransferProgress)
+ 
+
+Get a substream of the specified message.
+
+**Namespace:**&nbsp;<a href="N_MailKit">MailKit</a><br />**Assembly:**&nbsp;MailKit (in MailKit.dll) Version: 1.14.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+Stream GetStream(
+	UniqueId uid,
+	int offset,
+	int count,
+	CancellationToken cancellationToken = null,
+	ITransferProgress progress = null
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>uid</dt><dd>Type: <a href="T_MailKit_UniqueId">MailKit.UniqueId</a><br />The UID of the message.</dd><dt>offset</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The starting offset of the first desired byte.</dd><dt>count</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The number of bytes desired.</dd><dt>cancellationToken (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">System.Threading.CancellationToken</a><br />The cancellation token.</dd><dt>progress (Optional)</dt><dd>Type: <a href="T_MailKit_ITransferProgress">MailKit.ITransferProgress</a><br />The progress reporting mechanism.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/8f86tw9e" target="_blank">Stream</a><br />The stream.
+
+## Remarks
+Gets a substream of the message. If the starting offset is beyond the end of the message, an empty stream is returned. If the number of bytes desired extends beyond the end of the message, a truncated stream will be returned.
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_IMailFolder">IMailFolder Interface</a><br /><a href="Overload_MailKit_IMailFolder_GetStream">GetStream Overload</a><br /><a href="N_MailKit">MailKit Namespace</a><br />

@@ -1,0 +1,34 @@
+# IMailFolder.Sort Method (SearchOptions, SearchQuery, IList(OrderBy), CancellationToken)
+ 
+
+Sort messages matching the specified query.
+
+**Namespace:**&nbsp;<a href="N_MailKit">MailKit</a><br />**Assembly:**&nbsp;MailKit (in MailKit.dll) Version: 1.14.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+SearchResults Sort(
+	SearchOptions options,
+	SearchQuery query,
+	IList<OrderBy> orderBy,
+	CancellationToken cancellationToken = null
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>options</dt><dd>Type: <a href="T_MailKit_Search_SearchOptions">MailKit.Search.SearchOptions</a><br />The search options.</dd><dt>query</dt><dd>Type: <a href="T_MailKit_Search_SearchQuery">MailKit.Search.SearchQuery</a><br />The search query.</dd><dt>orderBy</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="T_MailKit_Search_OrderBy">OrderBy</a>)<br />The sort order.</dd><dt>cancellationToken (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">System.Threading.CancellationToken</a><br />The cancellation token.</dd></dl>
+
+#### Return Value
+Type: <a href="T_MailKit_Search_SearchResults">SearchResults</a><br />The search results.
+
+## Remarks
+Searches the folder for messages matching the specified query, returning the search results in the specified sort order.
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_IMailFolder">IMailFolder Interface</a><br /><a href="Overload_MailKit_IMailFolder_Sort">Sort Overload</a><br /><a href="N_MailKit">MailKit Namespace</a><br />

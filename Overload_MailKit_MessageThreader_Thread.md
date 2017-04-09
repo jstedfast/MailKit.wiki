@@ -1,0 +1,15 @@
+# MessageThreader.Thread Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MailKit_MessageThreader_Thread">Thread(IEnumerable(IMessageSummary), ThreadingAlgorithm)</a></td><td>
+Thread the messages according to the specified threading algorithm.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MailKit_MessageThreader_Thread_1">Thread(IEnumerable(IMessageSummary), ThreadingAlgorithm, IList(OrderBy))</a></td><td>
+Threads the messages according to the specified threading algorithm and sorts the resulting threads by the specified ordering.</td></tr></table>&nbsp;
+<a href="#messagethreader.thread-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_MessageThreader">MessageThreader Class</a><br /><a href="N_MailKit">MailKit Namespace</a><br />

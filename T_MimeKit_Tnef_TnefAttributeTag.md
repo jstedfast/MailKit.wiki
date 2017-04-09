@@ -1,0 +1,26 @@
+# TnefAttributeTag Enumeration
+ 
+
+A TNEF attribute tag.
+
+**Namespace:**&nbsp;<a href="N_MimeKit_Tnef">MimeKit.Tnef</a><br />**Assembly:**&nbsp;MimeKit (in MimeKit.dll) Version: 1.14.1.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public enum TnefAttributeTag
+```
+
+
+## Members
+&nbsp;<table><tr><th></th><th>Member name</th><th>Value</th><th>Description</th></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.Null">**Null**</td><td>0</td><td>A Null TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.Owner">**Owner**</td><td>393216</td><td>The Owner TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.SentFor">**SentFor**</td><td>393217</td><td>The SentFor TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.Delegate">**Delegate**</td><td>393218</td><td>The Delegate TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.OriginalMessageClass">**OriginalMessageClass**</td><td>458758</td><td>The OriginalMessageClass TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.DateStart">**DateStart**</td><td>196614</td><td>The DateStart TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.DateEnd">**DateEnd**</td><td>196615</td><td>The DateEnd TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AidOwner">**AidOwner**</td><td>327688</td><td>The AidOwner TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.RequestResponse">**RequestResponse**</td><td>262153</td><td>The RequestResponse TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.From">**From**</td><td>32768</td><td>The From TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.Subject">**Subject**</td><td>98308</td><td>The Subject TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.DateSent">**DateSent**</td><td>229381</td><td>The DateSent TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.DateReceived">**DateReceived**</td><td>229382</td><td>The DateReceived TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.MessageStatus">**MessageStatus**</td><td>425991</td><td>The MessageStatus TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.MessageClass">**MessageClass**</td><td>491528</td><td>The MessageClass TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.MessageId">**MessageId**</td><td>98313</td><td>The MessageId TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.ParentId">**ParentId**</td><td>98314</td><td>The ParentId TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.ConversationId">**ConversationId**</td><td>98315</td><td>The ConversationId TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.Body">**Body**</td><td>163852</td><td>The Body TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.Priority">**Priority**</td><td>294925</td><td>The Priority TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AttachData">**AttachData**</td><td>425999</td><td>The AttachData TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AttachTitle">**AttachTitle**</td><td>98320</td><td>The AttachTitle TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AttachMetaFile">**AttachMetaFile**</td><td>426001</td><td>The AttachMetaFile TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AttachCreateDate">**AttachCreateDate**</td><td>229394</td><td>The AttachCreateDate TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AttachModifyDate">**AttachModifyDate**</td><td>229395</td><td>The AttachModifyDate TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.DateModified">**DateModified**</td><td>229408</td><td>The DateModified TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AttachTransportFilename">**AttachTransportFilename**</td><td>430081</td><td>The AttachTransportFilename TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.AttachRenderData">**AttachRenderData**</td><td>430082</td><td>The AttachRenderData TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.MapiProperties">**MapiProperties**</td><td>430083</td><td>The MapiProperties TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.RecipientTable">**RecipientTable**</td><td>430084</td><td>The RecipientTable TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.Attachment">**Attachment**</td><td>430085</td><td>The Attachment TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.TnefVersion">**TnefVersion**</td><td>561158</td><td>The TnefVersion TNEF attribute.</td></tr><tr><td /><td target="F:MimeKit.Tnef.TnefAttributeTag.OemCodepage">**OemCodepage**</td><td>430087</td><td>The OemCodepage TNEF attribute.</td></tr></table>
+
+## Remarks
+A TNEF attribute tag.
+
+## See Also
+
+
+#### Reference
+<a href="N_MimeKit_Tnef">MimeKit.Tnef Namespace</a><br />

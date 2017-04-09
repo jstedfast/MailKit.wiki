@@ -1,0 +1,35 @@
+# GroupAddress.Parse Method (Byte[], Int32)
+ 
+
+Parses the given input buffer into a new <a href="T_MimeKit_GroupAddress">GroupAddress</a> instance.
+
+**Namespace:**&nbsp;<a href="N_MimeKit">MimeKit</a><br />**Assembly:**&nbsp;MimeKit (in MimeKit.dll) Version: 1.14.1.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static GroupAddress Parse(
+	byte[] buffer,
+	int startIndex
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>buffer</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/yyb1w04y" target="_blank">System.Byte</a>[]<br />The input buffer.</dd><dt>startIndex</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The starting index of the input buffer.</dd></dl>
+
+#### Return Value
+Type: <a href="T_MimeKit_GroupAddress">GroupAddress</a><br />The parsed <a href="T_MimeKit_GroupAddress">GroupAddress</a>.
+
+## Exceptions
+&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*buffer* is `null`.</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/8xt94y6e" target="_blank">ArgumentOutOfRangeException</a></td><td>*startIndex* is out of range.</td></tr><tr><td><a href="T_MimeKit_ParseException">ParseException</a></td><td>*buffer* could not be parsed.</td></tr></table>
+
+## Remarks
+Parses a single <a href="T_MimeKit_GroupAddress">GroupAddress</a>. If the address is not a group address or there is more than a single group address, then parsing will fail.
+
+## See Also
+
+
+#### Reference
+<a href="T_MimeKit_GroupAddress">GroupAddress Class</a><br /><a href="Overload_MimeKit_GroupAddress_Parse">Parse Overload</a><br /><a href="N_MimeKit">MimeKit Namespace</a><br />

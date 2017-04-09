@@ -1,0 +1,34 @@
+# IMailFolder.Append Method (IList(MimeMessage), IList(MessageFlags), CancellationToken, ITransferProgress)
+ 
+
+Append the specified messages to the folder.
+
+**Namespace:**&nbsp;<a href="N_MailKit">MailKit</a><br />**Assembly:**&nbsp;MailKit (in MailKit.dll) Version: 1.14.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+IList<UniqueId> Append(
+	IList<MimeMessage> messages,
+	IList<MessageFlags> flags,
+	CancellationToken cancellationToken = null,
+	ITransferProgress progress = null
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>messages</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="T_MimeKit_MimeMessage">MimeMessage</a>)<br />The list of messages to append to the folder.</dd><dt>flags</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">System.Collections.Generic.IList</a>(<a href="T_MailKit_MessageFlags">MessageFlags</a>)<br />The message flags to use for each message.</dd><dt>cancellationToken (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">System.Threading.CancellationToken</a><br />The cancellation token.</dd><dt>progress (Optional)</dt><dd>Type: <a href="T_MailKit_ITransferProgress">MailKit.ITransferProgress</a><br />The progress reporting mechanism.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/5y536ey6" target="_blank">IList</a>(<a href="T_MailKit_UniqueId">UniqueId</a>)<br />The UIDs of the appended messages, if available; otherwise an empty array.
+
+## Remarks
+Appends the specified messages to the folder and returns the UniqueIds assigned to the messages.
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_IMailFolder">IMailFolder Interface</a><br /><a href="Overload_MailKit_IMailFolder_Append">Append Overload</a><br /><a href="N_MailKit">MailKit Namespace</a><br />

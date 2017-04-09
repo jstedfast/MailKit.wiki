@@ -1,0 +1,29 @@
+# MessageFlagsChangedEventArgs Constructor (Int32, MessageFlags)
+ 
+
+Initializes a new instance of the <a href="T_MailKit_MessageFlagsChangedEventArgs">MessageFlagsChangedEventArgs</a> class.
+
+**Namespace:**&nbsp;<a href="N_MailKit">MailKit</a><br />**Assembly:**&nbsp;MailKit (in MailKit.dll) Version: 1.14.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public MessageFlagsChangedEventArgs(
+	int index,
+	MessageFlags flags
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>index</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/td2s409d" target="_blank">System.Int32</a><br />The message index.</dd><dt>flags</dt><dd>Type: <a href="T_MailKit_MessageFlags">MailKit.MessageFlags</a><br />The message flags.</dd></dl>
+
+## Remarks
+Creates a new <a href="T_MailKit_MessageFlagsChangedEventArgs">MessageFlagsChangedEventArgs</a>.
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_MessageFlagsChangedEventArgs">MessageFlagsChangedEventArgs Class</a><br /><a href="Overload_MailKit_MessageFlagsChangedEventArgs__ctor">MessageFlagsChangedEventArgs Overload</a><br /><a href="N_MailKit">MailKit Namespace</a><br />

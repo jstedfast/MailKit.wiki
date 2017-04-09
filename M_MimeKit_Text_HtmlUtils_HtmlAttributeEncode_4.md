@@ -1,0 +1,35 @@
+# HtmlUtils.HtmlAttributeEncode Method (String, Char)
+ 
+
+Encode an HTML attribute value.
+
+**Namespace:**&nbsp;<a href="N_MimeKit_Text">MimeKit.Text</a><br />**Assembly:**&nbsp;MimeKit (in MimeKit.dll) Version: 1.14.1.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public static string HtmlAttributeEncode(
+	string value,
+	char quote = '"'
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>value</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">System.String</a><br />The attribute value to encode.</dd><dt>quote (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/k493b04s" target="_blank">System.Char</a><br />The character to use for quoting the attribute value.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf" target="_blank">String</a><br />The encoded attribute value.
+
+## Exceptions
+&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*value* is `null`.</td></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/3w1b3114" target="_blank">ArgumentException</a></td><td>*quote* is not a valid quote character.</td></tr></table>
+
+## Remarks
+Encodes an HTML attribute value.
+
+## See Also
+
+
+#### Reference
+<a href="T_MimeKit_Text_HtmlUtils">HtmlUtils Class</a><br /><a href="Overload_MimeKit_Text_HtmlUtils_HtmlAttributeEncode">HtmlAttributeEncode Overload</a><br /><a href="N_MimeKit_Text">MimeKit.Text Namespace</a><br />

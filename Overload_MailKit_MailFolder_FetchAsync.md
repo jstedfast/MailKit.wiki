@@ -1,0 +1,31 @@
+# MailFolder.FetchAsync Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_8">FetchAsync(IList(Int32), MessageSummaryItems, CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message indexes.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_2">FetchAsync(IList(UniqueId), MessageSummaryItems, CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message UIDs.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_6">FetchAsync(IList(Int32), MessageSummaryItems, HashSet(HeaderId), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message indexes.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_7">FetchAsync(IList(Int32), MessageSummaryItems, HashSet(String), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message indexes.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_11">FetchAsync(IList(Int32), UInt64, MessageSummaryItems, CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message indexes that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_14">FetchAsync(Int32, Int32, MessageSummaryItems, CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the messages between the two indexes, inclusive.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync">FetchAsync(IList(UniqueId), MessageSummaryItems, HashSet(HeaderId), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message UIDs.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_1">FetchAsync(IList(UniqueId), MessageSummaryItems, HashSet(String), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message UIDs.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_5">FetchAsync(IList(UniqueId), UInt64, MessageSummaryItems, CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message UIDs that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_9">FetchAsync(IList(Int32), UInt64, MessageSummaryItems, HashSet(HeaderId), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message indexes that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_10">FetchAsync(IList(Int32), UInt64, MessageSummaryItems, HashSet(String), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message indexes that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_12">FetchAsync(Int32, Int32, MessageSummaryItems, HashSet(HeaderId), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the messages between the two indexes, inclusive.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_13">FetchAsync(Int32, Int32, MessageSummaryItems, HashSet(String), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the messages between the two indexes, inclusive.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_17">FetchAsync(Int32, Int32, UInt64, MessageSummaryItems, CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the messages between the two indexes (inclusive) that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_3">FetchAsync(IList(UniqueId), UInt64, MessageSummaryItems, HashSet(HeaderId), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message UIDs that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_4">FetchAsync(IList(UniqueId), UInt64, MessageSummaryItems, HashSet(String), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the specified message UIDs that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_15">FetchAsync(Int32, Int32, UInt64, MessageSummaryItems, HashSet(HeaderId), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the messages between the two indexes (inclusive) that have a higher mod-sequence value than the one specified.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")</td><td><a href="M_MailKit_MailFolder_FetchAsync_16">FetchAsync(Int32, Int32, UInt64, MessageSummaryItems, HashSet(String), CancellationToken)</a></td><td>
+Asynchronously fetch the message summaries for the messages between the two indexes (inclusive) that have a higher mod-sequence value than the one specified.</td></tr></table>&nbsp;
+<a href="#mailfolder.fetchasync-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_MailFolder">MailFolder Class</a><br /><a href="N_MailKit">MailKit Namespace</a><br />

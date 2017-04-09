@@ -1,0 +1,35 @@
+# IMailFolder.Append Method (FormatOptions, MimeMessage, MessageFlags, CancellationToken, ITransferProgress)
+ 
+
+Append the specified message to the folder.
+
+**Namespace:**&nbsp;<a href="N_MailKit">MailKit</a><br />**Assembly:**&nbsp;MailKit (in MailKit.dll) Version: 1.14.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+Nullable<UniqueId> Append(
+	FormatOptions options,
+	MimeMessage message,
+	MessageFlags flags = MessageFlags.None,
+	CancellationToken cancellationToken = null,
+	ITransferProgress progress = null
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>options</dt><dd>Type: <a href="T_MimeKit_FormatOptions">MimeKit.FormatOptions</a><br />The formatting options.</dd><dt>message</dt><dd>Type: <a href="T_MimeKit_MimeMessage">MimeKit.MimeMessage</a><br />The message.</dd><dt>flags (Optional)</dt><dd>Type: <a href="T_MailKit_MessageFlags">MailKit.MessageFlags</a><br />The message flags.</dd><dt>cancellationToken (Optional)</dt><dd>Type: <a href="http://msdn2.microsoft.com/en-us/library/dd384802" target="_blank">System.Threading.CancellationToken</a><br />The cancellation token.</dd><dt>progress (Optional)</dt><dd>Type: <a href="T_MailKit_ITransferProgress">MailKit.ITransferProgress</a><br />The progress reporting mechanism.</dd></dl>
+
+#### Return Value
+Type: <a href="http://msdn2.microsoft.com/en-us/library/b3h38hb0" target="_blank">Nullable</a>(<a href="T_MailKit_UniqueId">UniqueId</a>)<br />The UID of the appended message, if available; otherwise, `null`.
+
+## Remarks
+Appends the specified message to the folder and returns the UniqueId assigned to the message.
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_IMailFolder">IMailFolder Interface</a><br /><a href="Overload_MailKit_IMailFolder_Append">Append Overload</a><br /><a href="N_MailKit">MailKit Namespace</a><br />

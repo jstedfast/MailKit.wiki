@@ -1,0 +1,25 @@
+# MultipartEncrypted.Create Method 
+ 
+
+
+## Overload List
+&nbsp;<table><tr><th></th><th>Name</th><th>Description</th></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_11">Create(IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_10">Create(IEnumerable(MailboxAddress), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create">Create(EncryptionAlgorithm, IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_5">Create(OpenPgpContext, IEnumerable(MailboxAddress), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_6">Create(OpenPgpContext, IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_9">Create(PgpSecretKey, DigestAlgorithm, IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by signing and encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_7">Create(MailboxAddress, DigestAlgorithm, IEnumerable(MailboxAddress), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by signing and encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_1">Create(OpenPgpContext, EncryptionAlgorithm, IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_8">Create(PgpSecretKey, DigestAlgorithm, EncryptionAlgorithm, IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by signing and encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_2">Create(OpenPgpContext, MailboxAddress, DigestAlgorithm, IEnumerable(MailboxAddress), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by signing and encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_4">Create(OpenPgpContext, PgpSecretKey, DigestAlgorithm, IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by signing and encrypting the specified entity.</td></tr><tr><td>![Public method](media/pubmethod.gif "Public method")![Static member](media/static.gif "Static member")</td><td><a href="M_MimeKit_Cryptography_MultipartEncrypted_Create_3">Create(OpenPgpContext, PgpSecretKey, DigestAlgorithm, EncryptionAlgorithm, IEnumerable(PgpPublicKey), MimeEntity)</a></td><td> **Obsolete. **
+Create a multipart/encrypted MIME part by signing and encrypting the specified entity.</td></tr></table>&nbsp;
+<a href="#multipartencrypted.create-method">Back to Top</a>
+
+## See Also
+
+
+#### Reference
+<a href="T_MimeKit_Cryptography_MultipartEncrypted">MultipartEncrypted Class</a><br /><a href="N_MimeKit_Cryptography">MimeKit.Cryptography Namespace</a><br />

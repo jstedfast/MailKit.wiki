@@ -1,0 +1,34 @@
+# SearchQuery.Or Method (SearchQuery)
+ 
+
+Create a conditional OR operation.
+
+**Namespace:**&nbsp;<a href="N_MailKit_Search">MailKit.Search</a><br />**Assembly:**&nbsp;MailKit (in MailKit.dll) Version: 1.14.0.0
+
+## Syntax
+
+**C#**<br />
+``` C#
+public BinarySearchQuery Or(
+	SearchQuery expr
+)
+```
+
+
+#### Parameters
+&nbsp;<dl><dt>expr</dt><dd>Type: <a href="T_MailKit_Search_SearchQuery">MailKit.Search.SearchQuery</a><br />An additional query to execute.</dd></dl>
+
+#### Return Value
+Type: <a href="T_MailKit_Search_BinarySearchQuery">BinarySearchQuery</a><br />A <a href="T_MailKit_Search_BinarySearchQuery">BinarySearchQuery</a> representing the conditional AND operation.
+
+## Exceptions
+&nbsp;<table><tr><th>Exception</th><th>Condition</th></tr><tr><td><a href="http://msdn2.microsoft.com/en-us/library/27426hcy" target="_blank">ArgumentNullException</a></td><td>*expr* is `null`.</td></tr></table>
+
+## Remarks
+A conditional OR operation only evaluates the second operand if the first operand evaluates to true.
+
+## See Also
+
+
+#### Reference
+<a href="T_MailKit_Search_SearchQuery">SearchQuery Class</a><br /><a href="Overload_MailKit_Search_SearchQuery_Or">Or Overload</a><br /><a href="N_MailKit_Search">MailKit.Search Namespace</a><br />
