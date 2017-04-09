@@ -1,4 +1,4 @@
-- [Introduction](Introduction)
+- [Home](Home)
 - [License Agreement](License)
 - [Getting Started](Getting Started)
 - [Creating Messages](Creating Messages)
