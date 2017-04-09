@@ -1,4 +1,4 @@
-# Creating Messages
+# Creating-Messages
 
 MimeKit provides a number of ways to create messages.
 
@@ -168,4 +168,4 @@ To make things even simpler still, MimeKit allows you to explicitly cast a <a hr
 
 
 #### Other Resources
-<a href="Parsing Messages">Parsing Messages</a><br />
+<a href="Parsing-Messages">Parsing-Messages</a><br />

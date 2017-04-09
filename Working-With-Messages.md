@@ -1,4 +1,4 @@
-# Working with Messages
+# Working-With-Messages
 
 MimeKit provies a number of ways to get the data you want from a message.
 
@@ -430,4 +430,4 @@ There are a number of useful filters that can be applied to a <a href="T_MimeKit
 
 
 #### Other Resources
-[parsingmessages]<br />
+<a href="Parsing-Messages">Parsing-Messages</a><br />

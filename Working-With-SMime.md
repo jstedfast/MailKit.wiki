@@ -1,4 +1,4 @@
-# Working with S/MIME
+# Working-With-SMime
 
 This topic contains the following sections:
 &nbsp;<ul><li><a href="#creating-your-own-s/mime-context">Creating your own S/MIME Context</a></li>&nbsp;
@@ -247,4 +247,4 @@ public void VerifyPkcs7 (MimeMessage message)
 
 
 #### Other Resources
-<a href="Working With Messages">Working with Messages</a><br /><a href="Working With OpenPGP">Working with OpenPGP</a><br />
+<a href="Working-With-Messages">Working-With-Messages</a><br /><a href="Working-With-OpenPGP">Working-With-OpenPGP</a><br />

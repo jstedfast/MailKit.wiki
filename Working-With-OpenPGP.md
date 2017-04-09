@@ -1,4 +1,4 @@
-# Working with OpenPGP
+# Working-With-OpenPGP
 
 This topic contains the following sections:
 &nbsp;<ul><li><a href="#creating-your-own-openpgp-context">Creating your own OpenPGP Context</a></li>&nbsp;
@@ -182,4 +182,4 @@ public void Verify (MimeMessage message)
 
 
 #### Other Resources
-<a href="Working With Messages">Working with Messages</a><br /><a href="Working With SMime">Working with S/MIME</a><br />
+<a href="Working-With-Messages">Working-With-Messages</a><br /><a href="Working-With-SMime">Working-With-SMime</a><br />

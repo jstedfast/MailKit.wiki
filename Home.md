@@ -73,4 +73,4 @@ If MimeKit and/or MailKit have been helpful to you, please consider donating. Yo
 
 
 #### Other Resources
-<a href="Getting Started">Getting Started</a><br />
+<a href="Getting-Started">Getting Started</a><br />

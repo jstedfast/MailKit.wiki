@@ -1,4 +1,4 @@
-# Parsing Messages
+# Parsing-Messages
 
 One of the more common operations that MimeKit is meant for is parsing email messages from arbitrary streams. There are two ways of accomplishing this task.
 
@@ -51,4 +51,4 @@ while (!parser.IsEndOfStream) {
 
 
 #### Other Resources
-<a href="Creating Messages">Creating Messages</a><br /><a href="Working With Messages">Working with Messages</a><br />
+<a href="Creating-Messages">Creating-Messages</a><br /><a href="Working-With-Messages">Working-With-Messages</a><br />
